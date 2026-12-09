@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore as a list — Everyday Archives</title>
+  <meta name="description" content="Every exhibit in Everyday Archives, with captions, course connections, sources, and media — no 3D needed.">
+  <meta name="theme-color" content="#14291e">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2314291e'/%3E%3Cpath d='M14 50V24l18-10 18 10v26' fill='none' stroke='%23d8b874' stroke-width='4'/%3E%3Cpath d='M22 50V30M32 50V30M42 50V30' stroke='%23d8b874' stroke-width='4'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- All exhibit content: edit data/exhibits.js -->
+  <script src="data/exhibits.js"></script>
+  <script type="module" src="js/list.js"></script>
+</head>
+<body class="list-page">
+  <header class="lp-header">
+    <p class="ov-eyebrow" data-site="course">CSER 1010 — Introduction to Comparative Ethnic Studies · Columbia University</p>
+    <h1 data-site="title">Everyday Archives</h1>
+    <p class="ov-subtitle" data-site="subtitle">A Museum of Race, Identity, and Belonging</p>
+    <p class="ov-creators" data-site="creators">Created by Diya Shah, Chinasa, Nike, Angel Rivera, and Brooke Schiano-Gonzalez</p>
+    <a class="btn btn-primary" href="index.html">Enter the 3D museum</a>
+  </header>
+
+  <nav class="lp-nav" aria-label="Sections">
+    <ul id="lp-nav-list">
+      <li><a href="#about">About</a></li>
+      <li><a href="#bibliography">Annotated bibliography</a></li>
+      <li><a href="index.html">3D museum</a></li>
+    </ul>
+  </nav>
+
+  <main id="main" class="lp-main">
+    <section id="about" class="lp-section" aria-label="About the project">
+      <div class="lp-doc" id="about-doc"></div>
+    </section>
+    <div id="lp-sections"></div>
+    <section id="bibliography" class="lp-section" aria-label="Annotated bibliography">
+      <div class="lp-doc" id="bib-doc"></div>
+    </section>
+  </main>
+
+  <footer class="lp-footer" id="lp-footer">
+    <p>Built with <a href="https://threejs.org" target="_blank" rel="noopener">three.js</a> (MIT License). Fonts: EB Garamond and Inter (SIL Open Font License).</p>
+  </footer>
+
+  <noscript>
+    <div class="noscript">This page needs JavaScript to show the exhibits. Please turn JavaScript on.</div>
+  </noscript>
+</body>
+</html>
